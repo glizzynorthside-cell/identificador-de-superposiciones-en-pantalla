@@ -1,0 +1,1 @@
+# identificador-de-superposiciones-en-pantalla
